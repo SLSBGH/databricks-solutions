@@ -463,4 +463,3 @@ for skill in $SKILLS_TO_INSTALL; do
         echo -e "  ${GREEN}✓${NC} $skill"
     fi
 done
-

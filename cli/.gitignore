@@ -1,0 +1,13 @@
+# Build output
+dist/
+
+# Ignore .exe files except in releases/
+*.exe
+!releases/**/*.exe
+
+# Go
+*.test
+*.out
+coverage.txt
+
+coverage/
